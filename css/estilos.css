@@ -1,0 +1,169 @@
+/* Fuente, fondo y color del texto de toda la página */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    /* Colores propios del tema de Inicio, fuera de las variables compartidas. */
+    --color-home-bg: #fff7f8;
+    --color-home-border: #ebc9d1;
+    --color-home-subtitle: #79515e;
+    --color-home-button: #9b4563;
+    --color-home-button-hover: #7e344f;
+    --color-home-highlight: #fcebef;
+    --radius-home-button: 6px;
+
+    margin: 0;
+    font-family: var(--font-family-header);
+    background-color: var(--color-home-bg);
+    color: var(--color-text-warm);
+    line-height: 1.6;
+}
+
+/* Contenido centrado, con espacio a los lados */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 25px;
+    padding: 25px;
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-home-border);
+    border-radius: var(--radius-medium);
+}
+
+h2,
+h3,
+h4 {
+    margin-top: 0;
+    color: var(--color-brand-deep);
+}
+
+h2 {
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+/* Presentación y logo */
+#inicio {
+    text-align: center;
+}
+
+.subtitulo {
+    margin-top: 0;
+    color: var(--color-home-subtitle);
+    font-weight: bold;
+}
+
+figure {
+    margin: 25px 0;
+}
+
+figure img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    border: 3px solid var(--color-header-bg);
+    border-radius: var(--radius-medium);
+}
+
+figcaption {
+    margin-top: 10px;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+/* Enlace con apariencia de botón */
+.boton {
+    display: inline-block;
+    padding: var(--space-button-y) var(--space-button-x);
+    background-color: var(--color-home-button);
+    border-radius: var(--radius-home-button);
+    color: var(--color-text-light);
+    text-decoration: none;
+}
+
+.boton:hover {
+    background-color: var(--color-home-button-hover);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--color-nav-text);
+    outline-offset: 3px;
+}
+
+/* Lista de beneficios */
+#beneficios {
+    background-color: var(--color-home-highlight);
+}
+
+#beneficios ul {
+    margin-bottom: 0;
+    padding-left: 22px;
+}
+
+#beneficios li {
+    margin-bottom: 10px;
+}
+
+/* Videos: pasan a otra fila cuando falta espacio */
+#videos-demostracion {
+    text-align: center;
+}
+
+.lista-videos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.lista-videos article {
+    width: 300px;
+    max-width: 100%;
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 8;
+    border: 0;
+    border-radius: 6px;
+    background-color: var(--color-home-highlight);
+}
+
+/* Pie de página */
+footer {
+    padding: 20px 15px;
+    background-color: var(--color-header-bg);
+    text-align: center;
+    font-size: 1rem;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Ajustes sencillos para pantallas pequeñas */
+@media (max-width: 600px) {
+
+    h2 {
+        font-size: 26px;
+    }
+
+    main {
+        padding: 0 12px;
+        margin-top: 20px;
+    }
+
+    section {
+        padding: 20px 15px;
+    }
+}

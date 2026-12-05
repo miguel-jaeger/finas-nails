@@ -1,0 +1,214 @@
+/* Colores rosados y fondo claro, como en la galería. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/* Presentación y contenido centrado. */
+main {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: var(--space-page-y) var(--space-page-x);
+}
+
+h2 {
+    margin: 0 0 12px;
+    color: var(--color-primary-dark);
+    font-size: 28px;
+}
+
+#servicios > h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 35px;
+    letter-spacing: 1px;
+}
+
+#servicios > p {
+    max-width: 680px;
+    margin: 0 auto 35px;
+    color: var(--color-text-muted);
+    text-align: center;
+    font-size: 1rem;
+}
+
+/* Grid organiza las seis tarjetas en tres columnas. */
+.lista-servicios {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-card-gap);
+}
+
+.tarjeta {
+    padding: var(--space-card-padding);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-card);
+    background-color: var(--color-card-bg);
+    box-shadow: var(--shadow-card);
+}
+
+.tarjeta:hover {
+    border-color: var(--color-primary);
+}
+
+.numero {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: var(--radius-medium);
+    background-color: var(--color-secondary);
+    color: var(--color-primary-dark);
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    margin: 16px 0 10px;
+    font-size: 20px;
+}
+
+.tarjeta p {
+    margin: 0;
+    color: var(--color-text-muted);
+}
+
+/* Tabla con los precios originales del proyecto. */
+#tarifas {
+    margin-top: 50px;
+    padding: 28px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-card);
+    background-color: var(--color-card-bg);
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+caption {
+    padding: 0 0 18px;
+    color: var(--color-text-muted);
+    text-align: left;
+}
+
+th,
+td {
+    padding: 16px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: var(--color-secondary);
+    color: var(--color-primary-dark);
+}
+
+td:last-child {
+    color: var(--color-primary-dark);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nota {
+    margin: 18px 0 0;
+    color: var(--color-text-muted);
+    font-size: 1rem;
+}
+
+/* Invitación a reservar una cita. */
+#reserva {
+    margin-top: 35px;
+    padding: 35px 20px;
+    border-radius: var(--radius-card);
+    background-color: var(--color-secondary);
+    text-align: center;
+}
+
+#reserva p {
+    margin: 0 0 22px;
+    color: var(--color-text-muted);
+}
+
+.boton {
+    display: inline-block;
+    padding: var(--space-button-y) var(--space-button-x);
+    border-radius: var(--radius-control);
+    background-color: var(--color-primary-dark);
+    color: var(--color-text-light);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.boton:hover {
+    background-color: var(--color-accent-strong);
+}
+
+.enlace-galeria {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 0;
+    color: var(--color-accent-strong);
+}
+
+a:focus-visible,
+.tabla-contenedor:focus-visible {
+    outline: 3px solid var(--color-accent-strong);
+    outline-offset: 4px;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 30px 20px;
+    background-color: var(--color-footer-bg);
+    color: var(--color-text-light);
+    text-align: center;
+    font-size: 1rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Dos columnas en tablets y una en celulares. */
+@media (max-width: 900px) {
+    .lista-servicios {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: var(--space-page-mobile-y) var(--space-page-mobile-x);
+    }
+
+
+    #servicios > h2 {
+        font-size: 28px;
+    }
+
+    .lista-servicios {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    #tarifas {
+        padding: 20px 10px;
+    }
+
+    th,
+    td {
+        padding: 10px 6px;
+        vertical-align: top;
+        overflow-wrap: anywhere;
+    }
+}
